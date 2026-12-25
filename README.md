@@ -41,4 +41,4 @@ An incident can't be closed while it has open tasks or unfinished training, unle
 
 ---
 
-Horacio Parisotto · Senior Full-Stack & AI Engineer · [Portfolio](https://www.horacioparisotto.com/) · [LinkedIn](https://www.linkedin.com/in/horacioparisotto/)
+Horacio Parisotto · Senior / Lead Full-Stack, Search & AI Engineer · [Portfolio](https://www.horacioparisotto.com/) · [LinkedIn](https://www.linkedin.com/in/horacioparisotto/)
