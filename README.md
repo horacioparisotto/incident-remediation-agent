@@ -9,7 +9,7 @@ Patterns from the remediation agent I designed with the CTO of **[StackFactor](h
 > **Rewritten from scratch to protect client code.** This is not the production source: names, schemas and infrastructure are replaced. The domain code depends on small ports; [`src/mongo.ts`](src/mongo.ts) implements them on MongoDB, and the tests use in-memory implementations with the same contracts. The MCP tools are tested end to end with the official MCP SDK client.
 
 **Guarantees:** 0 standing credentials · 0 direct database access · 0 duplicate runs · same-day remediation.
-Full case study: [horacioparisotto.com](https://www.horacioparisotto.com/)
+Full case study: [horacioparisotto.com](https://horacioparisotto.com/)
 
 ```bash
 npm ci && npm test
@@ -45,4 +45,4 @@ An incident can't be closed while it has open tasks or unfinished training, unle
 
 ---
 
-Horacio Parisotto · Senior / Lead Full-Stack, Search & AI Engineer · [Portfolio](https://www.horacioparisotto.com/) · [LinkedIn](https://www.linkedin.com/in/horacioparisotto/)
+Horacio Parisotto · Senior / Lead Full-Stack, Search & AI Engineer · [Portfolio](https://horacioparisotto.com/) · [LinkedIn](https://www.linkedin.com/in/horacioparisotto/)
