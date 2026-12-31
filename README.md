@@ -9,7 +9,8 @@ Patterns from the remediation agent I designed with the CTO of **[StackFactor](h
 > **Rewritten from scratch to protect client code.** This is not the production source: names, schemas and infrastructure are replaced. The domain code depends on small ports; [`src/mongo.ts`](src/mongo.ts) implements them on MongoDB, and the tests use in-memory implementations with the same contracts. The MCP tools are tested end to end with the official MCP SDK client.
 
 **Guarantees:** 0 standing credentials · 0 direct database access · 0 duplicate runs · same-day remediation.
-Full case study: [horacioparisotto.com](https://horacioparisotto.com/)
+Full case study: [horacioparisotto.com](https://horacioparisotto.com/)<br>
+Write-up: [An AI agent with zero credentials: least privilege with MCP tools](https://horacioparisotto.com/blog/mcp-agent-least-privilege.html)
 
 ```bash
 npm ci && npm test
